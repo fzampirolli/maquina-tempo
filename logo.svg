@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="mtLogoTitle mtLogoDesc">
+  <title id="mtLogoTitle">Máquina do Tempo do Código</title>
+  <desc id="mtLogoDesc">Um relógio com o símbolo de código e uma seta de retrocesso.</desc>
+  <defs>
+    <linearGradient id="mtBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b3d91"/>
+      <stop offset=".52" stop-color="#4f46e5"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="mtMint" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a7f3d0"/>
+      <stop offset="1" stop-color="#5eead4"/>
+    </linearGradient>
+    <radialGradient id="mtGlow" cx=".3" cy=".18" r=".9">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".28"/>
+      <stop offset=".55" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="112" fill="url(#mtBg)"/>
+  <rect width="512" height="512" rx="112" fill="url(#mtGlow)"/>
+
+  <!-- anéis discretos de fundo -->
+  <circle cx="256" cy="256" r="206" fill="none" stroke="#ffffff" stroke-opacity=".08" stroke-width="2"/>
+  <circle cx="256" cy="256" r="182" fill="none" stroke="#ffffff" stroke-opacity=".10" stroke-width="2"/>
+
+  <!-- marcações do relógio -->
+  <g stroke="#ffffff" stroke-opacity=".52" stroke-linecap="round" stroke-width="8">
+    <path d="M256 78v15"/>
+    <path d="M256 419v15"/>
+    <path d="M78 256h15"/>
+    <path d="M419 256h15"/>
+    <path d="M130 130l11 11"/>
+    <path d="M371 371l11 11"/>
+    <path d="M382 130l-11 11"/>
+    <path d="M141 371l-11 11"/>
+  </g>
+
+  <!-- mostrador -->
+  <circle cx="256" cy="256" r="154" fill="none" stroke="#ffffff" stroke-width="16"/>
+
+  <!-- arco de retrocesso -->
+  <path d="M111 203A154 154 0 0 1 309 111" fill="none" stroke="url(#mtMint)" stroke-width="16" stroke-linecap="round"/>
+  <path d="M93 221L126 209L96 197Z" fill="url(#mtMint)"/>
+
+  <!-- símbolo de código -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M222 200L172 256L222 312" stroke="#ffffff" stroke-width="26"/>
+    <path d="M290 200L340 256L290 312" stroke="#ffffff" stroke-width="26"/>
+    <path d="M288 188L224 324" stroke="url(#mtMint)" stroke-width="20"/>
+  </g>
+</svg>

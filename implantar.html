@@ -73,7 +73,7 @@
 
   <p class="lead">
     Pacote de revisão da <strong>Máquina do Tempo do Código</strong> para
-    rodar a timeline, a FAQ lexical e a página do aluno sem depender da
+    executar a timeline, a FAQ lexical e a página do aluno sem depender da
     infraestrutura da UFABC. A instância da UFABC atende ao piloto de 2027 e
     <strong>não é um serviço hospedado</strong> para outras instituições; cada
     IES deve implantar a sua própria instância.
@@ -108,8 +108,8 @@ docker compose up --build
     <pre><code>docker build -t maquina-tempo-review .
 docker run --rm -p 8090:8090 maquina-tempo-review</code></pre>
     <p>Abra:</p>
-    <pre><code>http://localhost:8090/tutor/aluno?atividade=cs2-ep04-10-triangulo
-http://localhost:8090/tutor/maquina-tempo?atividade=cs2-ep04-10-triangulo
+    <pre><code>http://localhost:8090/tutor/aluno?atividade=demo-piramide-alternada
+http://localhost:8090/tutor/maquina-tempo?atividade=demo-piramide-alternada
 http://localhost:8090/tutor/consentimento
 http://localhost:8090/tutor/api/health</code></pre>
     <p class="note">O <code>health</code> deve responder <code>ok: true</code>;
@@ -124,11 +124,12 @@ http://localhost:8090/tutor/api/health</code></pre>
     <ul>
       <li>portal: <code>http://localhost:8090/tutor/professor</code></li>
       <li>token demo: <code>demo-token</code></li>
-      <li>EP privado: <code>prof-demo-laco</code></li>
+      <li>Exercício privado: <code>prof-demo-laco</code></li>
       <li>turmas: <code>http://localhost:8090/tutor/professor/turmas</code></li>
     </ul>
-    <p>Crie uma turma, gere uma lista/HTML com o EP demo e teste o código de
-       <strong>4 caracteres</strong>. O código aparece uma única vez; rotacione,
+    <p>Crie uma turma, gere uma lista/HTML com o exercício demo e teste o código de
+       <strong>12 caracteres URL-safe</strong> (o link com <code>#codigo</code>
+       abre sem digitar). O código aparece uma única vez; rotacione,
        encerre ou exclua a turma se precisar. A conta demo é
        apenas local e não existe na instância da UFABC.</p>
   </div>
@@ -150,7 +151,7 @@ http://localhost:8090/tutor/api/health</code></pre>
         <li>busca semântica com <code>bge-m3</code>;</li>
         <li>RAG de autoria.</li>
       </ul>
-      <p class="note">O Ollama roda em CPU com modelos pequenos, mas a latência
+      <p class="note">O Ollama executa em CPU com modelos pequenos, mas a latência
         não atende uma turma de 40 alunos.</p>
     </div>
   </div>
@@ -189,7 +190,7 @@ http://localhost:8090/tutor/api/health</code></pre>
        O chat exige o aceite do termo de consentimento na versão vigente; os
        logs são pseudônimos. A timeline e a FAQ lexical funcionam sem chat.</p>
     <p><strong>Este pacote é público e não tem controle de turma.</strong> Em
-       produção, o professor pode distribuir os EPs em HTML, mas a URL do EP,
+       produção, o professor pode distribuir os exercícios em HTML, mas a URL do exercício,
        sozinha, não é credencial. O desenho recomendado combina link assinado
        com expiração, código de turma, cookie <code>HttpOnly</code> e cota por
        turma. Isso reduz uso casual; para garantir “apenas matriculados”, é

@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Portal do professor — Máquina do Tempo</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="favicon-180.png">
 <meta http-equiv="refresh" content="0; url=https://vision.ufabc.edu.br/tutor/professor">
 <style>
   :root {
@@ -28,11 +31,7 @@
     box-shadow: 0 20px 50px rgba(15, 23, 42, .12);
   }
   .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; color: var(--ink-2); }
-  .logo {
-    display: inline-grid; place-items: center; width: 36px; height: 36px;
-    border-radius: 11px; background: var(--accent-soft); color: var(--accent);
-    font-size: .74rem; font-weight: 900; letter-spacing: .04em;
-  }
+  .logo { display: block; width: 36px; height: 36px; border-radius: 11px; }
   h1 { margin: 22px 0 6px; font-size: 1.75rem; line-height: 1.15; letter-spacing: -.03em; }
   p { margin: 0 0 10px; color: var(--ink-2); font-size: .94rem; line-height: 1.55; }
   .lead { color: var(--muted); }
@@ -57,9 +56,9 @@
 </head>
 <body>
   <main class="card">
-    <div class="brand"><span class="logo">MT</span><span>Máquina do Tempo</span></div>
+    <div class="brand"><img class="logo" src="logo.svg" alt=""><span>Máquina do Tempo</span></div>
     <h1>O estúdio foi incorporado ao portal.</h1>
-    <p class="lead">Crie, edite e publique EPs no portal do professor. O link antigo continua funcionando e leva você para o lugar certo.</p>
+    <p class="lead">Crie, edite e publique exercícios no portal do professor. O link antigo continua funcionando e leva você para o lugar certo.</p>
     <div class="actions">
       <a class="btn btn--primary" href="https://vision.ufabc.edu.br/tutor/professor">
         <span>Abrir o portal do professor</span><span class="arrow">→</span>
@@ -69,7 +68,7 @@
       </a>
     </div>
     <p class="note">A página real do aluno é
-      <a href="https://vision.ufabc.edu.br/tutor/aluno?atividade=cs2-ep04-10-triangulo">/tutor/aluno</a>.</p>
+      <a href="https://vision.ufabc.edu.br/tutor/aluno">/tutor/aluno</a>.</p>
   </main>
   <script>
     location.replace("https://vision.ufabc.edu.br/tutor/professor");
