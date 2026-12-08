@@ -73,11 +73,22 @@
 
   <p class="lead">
     Pacote de revisão da <strong>Máquina do Tempo do Código</strong> para
-    executar a timeline, a FAQ lexical e a página do aluno sem depender da
+    executar a timeline, a FAQ lexical e a página do estudante sem depender da
     infraestrutura da <a href="https://www.ufabc.edu.br" target="_blank" rel="noopener">UFABC</a>. A instância da UFABC atende ao piloto de 2027 e
     <strong>não é um serviço hospedado</strong> para outras instituições; cada
     IES deve implantar a sua própria instância.
   </p>
+
+  <div class="card warn">
+    <h3>O que este pacote tem (e o que não tem)</h3>
+    <p>O pacote público é um retrato de <strong>14/11/2026</strong>. Ele traz a
+       linha do tempo de <strong>Python</strong> (Pyodide), a página do estudante,
+       o consentimento e um portal de demonstração. Não traz o que entrou depois:
+       a linha do tempo de <strong>C</strong> (interpretador didático, memória,
+       listas e árvores desenhadas), os exemplos de AED I, o banco MySQL, a
+       exportação <code>.mbz</code> para o Moodle e os nós de IA. Um pacote novo
+       sai quando a licença e o titular do código forem confirmados.</p>
+  </div>
 
   <div class="buttons">
     <a class="btn btn-primary"
@@ -138,10 +149,10 @@ http://localhost:8090/tutor/api/health</code></pre>
     <div class="card ok">
       <h3>Funciona sem GPU</h3>
       <ul>
-        <li>execução real de Python no navegador (Pyodide/WASM);</li>
+        <li>execução real de Python no navegador (Pyodide/WASM; a versão em C não está neste pacote);</li>
         <li>linha do tempo, variáveis, saída e fluxograma;</li>
         <li>casos de teste e FAQ lexical;</li>
-        <li>páginas do aluno, timeline e consentimento.</li>
+        <li>páginas do estudante, timeline e consentimento.</li>
       </ul>
     </div>
     <div class="card warn">
@@ -152,7 +163,7 @@ http://localhost:8090/tutor/api/health</code></pre>
         <li>RAG de autoria.</li>
       </ul>
       <p class="note">O Ollama executa em CPU com modelos pequenos, mas a latência
-        não atende uma turma de 40 alunos.</p>
+        não atende uma turma de 40 estudantes.</p>
     </div>
   </div>
 
@@ -194,7 +205,7 @@ http://localhost:8090/tutor/api/health</code></pre>
        sozinha, não é credencial. O desenho recomendado combina link assinado
        com expiração, código de turma, cookie <code>HttpOnly</code> e cota por
        turma. Isso reduz uso casual; para garantir “apenas matriculados”, é
-       preciso LTI/SSO com o Moodle ou código individual por aluno.</p>
+       preciso LTI/SSO com o Moodle ou código individual por estudante.</p>
     <p>O código completo fica no repositório privado
        <code>fzampirolli/maquina-tempo-cs2</code>. O pacote de revisão é o
        recorte público para outra IES ou revisor testar localmente. O Artigo 1
@@ -203,7 +214,7 @@ http://localhost:8090/tutor/api/health</code></pre>
 
   <footer>
     Máquina do Tempo do Código · pacote de revisão de 14/11/2026 · página sem
-    token, sem IP interno e sem dados de alunos.
+    token, sem IP interno e sem dados de estudantes.
   </footer>
 </main>
 </body>
